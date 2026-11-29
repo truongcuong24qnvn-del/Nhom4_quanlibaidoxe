@@ -1,0 +1,1535 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "full_name": "Quản trị viên",
+      "role": "admin"
+    },
+    {
+      "username": "khachhang",
+      "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "full_name": "Nguyễn Minh Anh",
+      "role": "customer",
+      "phone": "0912345670"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V001",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "owner": "Nguyễn Minh Anh",
+      "phone": "0912345670",
+      "customer_username": "khachhang"
+    },
+    {
+      "id": "V002",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "owner": "Trần Gia Huy",
+      "phone": "0912345671"
+    },
+    {
+      "id": "V003",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "owner": "Lê Hoàng Nam",
+      "phone": "0912345672"
+    },
+    {
+      "id": "V004",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "owner": "Phạm Thu Hà",
+      "phone": "0912345673"
+    },
+    {
+      "id": "V005",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "owner": "Võ Quốc Bảo",
+      "phone": "0912345674"
+    },
+    {
+      "id": "V006",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "owner": "Đặng Ngọc Linh",
+      "phone": "0912345675"
+    },
+    {
+      "id": "V007",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "owner": "Bùi Thanh Tùng",
+      "phone": "0912345676"
+    },
+    {
+      "id": "V008",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "owner": "Đỗ Khánh Vy",
+      "phone": "0912345677"
+    },
+    {
+      "id": "V009",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "owner": "Ngô Đức Long",
+      "phone": "0912345678"
+    },
+    {
+      "id": "V010",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "owner": "Phan Mai Chi",
+      "phone": "0912345679"
+    },
+    {
+      "id": "V011",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "owner": "Dương Anh Khoa",
+      "phone": "0912345680"
+    },
+    {
+      "id": "V012",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "owner": "Hoàng Bảo Trâm",
+      "phone": "0912345681"
+    },
+    {
+      "id": "V013",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "owner": "Vũ Nhật Minh",
+      "phone": "0912345682"
+    },
+    {
+      "id": "V014",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "owner": "Đinh Hải Yến",
+      "phone": "0912345683"
+    },
+    {
+      "id": "V015",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "owner": "Cao Tuấn Kiệt",
+      "phone": "0912345684"
+    },
+    {
+      "id": "V016",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "owner": "Lý Ngọc Hân",
+      "phone": "0912345685"
+    },
+    {
+      "id": "V017",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "owner": "Trương Gia Bảo",
+      "phone": "0912345686"
+    },
+    {
+      "id": "V018",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "owner": "Mai Thùy Dương",
+      "phone": "0912345687"
+    },
+    {
+      "id": "V-8BE23745",
+      "plate": "43A1-333.33",
+      "vehicle_type": "Xe may",
+      "owner": "Trương Cường",
+      "phone": "0899920077",
+      "email": ""
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "P01",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P02",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P03",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P04",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P05",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P06",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P07",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P08",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P09",
+      "vehicle_type": "Xe may",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P10",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P11",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P12",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P13",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P14",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P15",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P16",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P17",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P18",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P19",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P20",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P21",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P22",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P23",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P24",
+      "vehicle_type": "Xe may",
+      "status": "free"
+    },
+    {
+      "slot_id": "P25",
+      "vehicle_type": "O to",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P26",
+      "vehicle_type": "O to",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P27",
+      "vehicle_type": "O to",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P28",
+      "vehicle_type": "O to",
+      "status": "occupied"
+    },
+    {
+      "slot_id": "P29",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P30",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P31",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P32",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P33",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P34",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P35",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P36",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P37",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P38",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P39",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P40",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P41",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P42",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P43",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P44",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P45",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P46",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P47",
+      "vehicle_type": "O to",
+      "status": "free"
+    },
+    {
+      "slot_id": "P48",
+      "vehicle_type": "O to",
+      "status": "free"
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "LS-0001",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P21",
+      "check_in": "2026-10-27T08:10:00+07:00",
+      "check_out": "2026-10-27T15:10:00+07:00",
+      "fee": 35000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0002",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P24",
+      "check_in": "2026-10-27T09:10:00+07:00",
+      "check_out": "2026-10-27T11:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0003",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P21",
+      "check_in": "2026-10-23T10:10:00+07:00",
+      "check_out": "2026-10-23T14:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0004",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P23",
+      "check_in": "2026-10-26T11:10:00+07:00",
+      "check_out": "2026-10-26T12:10:00+07:00",
+      "fee": 5000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0005",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P19",
+      "check_in": "2026-10-27T12:10:00+07:00",
+      "check_out": "2026-10-27T17:10:00+07:00",
+      "fee": 25000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0006",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P08",
+      "check_in": "2026-10-25T13:10:00+07:00",
+      "check_out": "2026-10-25T17:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0007",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P01",
+      "check_in": "2026-10-20T14:10:00+07:00",
+      "check_out": "2026-10-20T17:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0008",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P03",
+      "check_in": "2026-10-21T15:10:00+07:00",
+      "check_out": "2026-10-21T19:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0009",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P07",
+      "check_in": "2026-10-23T16:10:00+07:00",
+      "check_out": "2026-10-23T19:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0010",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P26",
+      "check_in": "2026-10-16T08:10:00+07:00",
+      "check_out": "2026-10-16T13:10:00+07:00",
+      "fee": 100000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0011",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P43",
+      "check_in": "2026-10-23T09:10:00+07:00",
+      "check_out": "2026-10-23T18:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0012",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P31",
+      "check_in": "2026-10-16T10:10:00+07:00",
+      "check_out": "2026-10-16T18:10:00+07:00",
+      "fee": 160000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0013",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P39",
+      "check_in": "2026-10-21T11:10:00+07:00",
+      "check_out": "2026-10-21T16:10:00+07:00",
+      "fee": 100000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0014",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "slot_id": "P34",
+      "check_in": "2026-10-18T12:10:00+07:00",
+      "check_out": "2026-10-18T15:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0015",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "slot_id": "P25",
+      "check_in": "2026-10-11T13:10:00+07:00",
+      "check_out": "2026-10-11T18:10:00+07:00",
+      "fee": 100000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0016",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "slot_id": "P34",
+      "check_in": "2026-10-16T14:10:00+07:00",
+      "check_out": "2026-10-16T23:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0017",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "slot_id": "P47",
+      "check_in": "2026-10-17T15:10:00+07:00",
+      "check_out": "2026-10-17T23:10:00+07:00",
+      "fee": 160000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0018",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "slot_id": "P38",
+      "check_in": "2026-10-10T16:10:00+07:00",
+      "check_out": "2026-10-10T20:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0019",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P08",
+      "check_in": "2026-10-14T08:10:00+07:00",
+      "check_out": "2026-10-14T13:10:00+07:00",
+      "fee": 25000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0020",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P05",
+      "check_in": "2026-10-06T09:10:00+07:00",
+      "check_out": "2026-10-06T12:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0021",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P24",
+      "check_in": "2026-10-11T10:10:00+07:00",
+      "check_out": "2026-10-11T13:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0022",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P24",
+      "check_in": "2026-10-08T11:10:00+07:00",
+      "check_out": "2026-10-08T14:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0023",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P05",
+      "check_in": "2026-10-05T12:10:00+07:00",
+      "check_out": "2026-10-05T16:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0024",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P02",
+      "check_in": "2026-10-05T13:10:00+07:00",
+      "check_out": "2026-10-05T19:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0025",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-10-05T14:10:00+07:00",
+      "check_out": "2026-10-05T15:10:00+07:00",
+      "fee": 5000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0026",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-10-09T15:10:00+07:00",
+      "check_out": "2026-10-09T22:10:00+07:00",
+      "fee": 35000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0027",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P10",
+      "check_in": "2026-10-07T16:10:00+07:00",
+      "check_out": "2026-10-07T22:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0028",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P48",
+      "check_in": "2026-10-03T08:10:00+07:00",
+      "check_out": "2026-10-03T12:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0029",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P47",
+      "check_in": "2026-10-28T09:10:00+07:00",
+      "check_out": "2026-10-28T13:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0030",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P25",
+      "check_in": "2026-10-27T10:10:00+07:00",
+      "check_out": "2026-10-27T18:10:00+07:00",
+      "fee": 160000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0031",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P28",
+      "check_in": "2026-10-29T11:10:00+07:00",
+      "check_out": "2026-10-29T15:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0032",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "slot_id": "P28",
+      "check_in": "2026-10-23T12:10:00+07:00",
+      "check_out": "2026-10-23T19:10:00+07:00",
+      "fee": 140000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0033",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "slot_id": "P44",
+      "check_in": "2026-10-28T13:10:00+07:00",
+      "check_out": "2026-10-28T17:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0034",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "slot_id": "P46",
+      "check_in": "2026-10-28T14:10:00+07:00",
+      "check_out": "2026-10-28T15:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0035",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "slot_id": "P34",
+      "check_in": "2026-10-28T15:10:00+07:00",
+      "check_out": "2026-10-28T18:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0036",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "slot_id": "P41",
+      "check_in": "2026-10-24T16:10:00+07:00",
+      "check_out": "2026-10-25T01:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0037",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P23",
+      "check_in": "2026-10-21T08:10:00+07:00",
+      "check_out": "2026-10-21T11:10:00+07:00",
+      "fee": 15000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0038",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P13",
+      "check_in": "2026-10-18T09:10:00+07:00",
+      "check_out": "2026-10-18T12:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0039",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P22",
+      "check_in": "2026-10-22T10:10:00+07:00",
+      "check_out": "2026-10-22T14:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0040",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P21",
+      "check_in": "2026-10-14T11:10:00+07:00",
+      "check_out": "2026-10-14T17:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0041",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P07",
+      "check_in": "2026-10-15T12:10:00+07:00",
+      "check_out": "2026-10-15T15:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0042",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P02",
+      "check_in": "2026-10-15T13:10:00+07:00",
+      "check_out": "2026-10-15T17:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0043",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-10-17T14:10:00+07:00",
+      "check_out": "2026-10-17T20:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0044",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P19",
+      "check_in": "2026-10-10T15:10:00+07:00",
+      "check_out": "2026-10-10T18:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0045",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P21",
+      "check_in": "2026-10-09T16:10:00+07:00",
+      "check_out": "2026-10-09T18:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0046",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P25",
+      "check_in": "2026-10-15T08:10:00+07:00",
+      "check_out": "2026-10-15T13:10:00+07:00",
+      "fee": 100000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0047",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P40",
+      "check_in": "2026-10-07T09:10:00+07:00",
+      "check_out": "2026-10-07T11:10:00+07:00",
+      "fee": 40000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0048",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P25",
+      "check_in": "2026-10-09T10:10:00+07:00",
+      "check_out": "2026-10-09T14:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0049",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P38",
+      "check_in": "2026-10-08T11:10:00+07:00",
+      "check_out": "2026-10-08T12:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0050",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "slot_id": "P47",
+      "check_in": "2026-10-10T12:10:00+07:00",
+      "check_out": "2026-10-10T21:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0051",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "slot_id": "P32",
+      "check_in": "2026-10-06T13:10:00+07:00",
+      "check_out": "2026-10-06T22:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0052",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "slot_id": "P36",
+      "check_in": "2026-10-06T14:10:00+07:00",
+      "check_out": "2026-10-06T21:10:00+07:00",
+      "fee": 140000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0053",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "slot_id": "P46",
+      "check_in": "2026-10-06T15:10:00+07:00",
+      "check_out": "2026-10-06T18:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0054",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "slot_id": "P30",
+      "check_in": "2026-10-03T16:10:00+07:00",
+      "check_out": "2026-10-03T22:10:00+07:00",
+      "fee": 120000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0055",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P09",
+      "check_in": "2026-10-05T08:10:00+07:00",
+      "check_out": "2026-10-05T11:10:00+07:00",
+      "fee": 15000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0056",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-09-29T09:10:00+07:00",
+      "check_out": "2026-09-29T14:10:00+07:00",
+      "fee": 25000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0057",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P06",
+      "check_in": "2026-10-29T10:10:00+07:00",
+      "check_out": "2026-10-29T12:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0058",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P11",
+      "check_in": "2026-10-30T11:10:00+07:00",
+      "check_out": "2026-10-30T12:10:00+07:00",
+      "fee": 5000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0059",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-10-25T12:10:00+07:00",
+      "check_out": "2026-10-25T18:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0060",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P03",
+      "check_in": "2026-10-23T13:10:00+07:00",
+      "check_out": "2026-10-23T16:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0061",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P08",
+      "check_in": "2026-10-29T14:10:00+07:00",
+      "check_out": "2026-10-29T20:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0062",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P04",
+      "check_in": "2026-10-24T15:10:00+07:00",
+      "check_out": "2026-10-24T17:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0063",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P14",
+      "check_in": "2026-10-23T16:10:00+07:00",
+      "check_out": "2026-10-23T21:10:00+07:00",
+      "fee": 25000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0064",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P31",
+      "check_in": "2026-10-22T08:10:00+07:00",
+      "check_out": "2026-10-22T10:10:00+07:00",
+      "fee": 40000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0065",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P28",
+      "check_in": "2026-10-26T09:10:00+07:00",
+      "check_out": "2026-10-26T16:10:00+07:00",
+      "fee": 140000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0066",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P31",
+      "check_in": "2026-10-21T10:10:00+07:00",
+      "check_out": "2026-10-21T19:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0067",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P34",
+      "check_in": "2026-10-24T11:10:00+07:00",
+      "check_out": "2026-10-24T18:10:00+07:00",
+      "fee": 140000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0068",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "slot_id": "P26",
+      "check_in": "2026-10-16T12:10:00+07:00",
+      "check_out": "2026-10-16T16:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0069",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "slot_id": "P44",
+      "check_in": "2026-10-15T13:10:00+07:00",
+      "check_out": "2026-10-15T16:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0070",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "slot_id": "P48",
+      "check_in": "2026-10-13T14:10:00+07:00",
+      "check_out": "2026-10-13T22:10:00+07:00",
+      "fee": 160000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0071",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "slot_id": "P41",
+      "check_in": "2026-10-20T15:10:00+07:00",
+      "check_out": "2026-10-20T18:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0072",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "slot_id": "P40",
+      "check_in": "2026-10-13T16:10:00+07:00",
+      "check_out": "2026-10-13T22:10:00+07:00",
+      "fee": 120000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0073",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P07",
+      "check_in": "2026-10-15T08:10:00+07:00",
+      "check_out": "2026-10-15T09:10:00+07:00",
+      "fee": 5000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0074",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P16",
+      "check_in": "2026-10-16T09:10:00+07:00",
+      "check_out": "2026-10-16T14:10:00+07:00",
+      "fee": 25000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0075",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P20",
+      "check_in": "2026-10-15T10:10:00+07:00",
+      "check_out": "2026-10-15T13:10:00+07:00",
+      "fee": 15000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0076",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P06",
+      "check_in": "2026-10-11T11:10:00+07:00",
+      "check_out": "2026-10-11T15:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0077",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P08",
+      "check_in": "2026-10-14T12:10:00+07:00",
+      "check_out": "2026-10-14T16:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0078",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P01",
+      "check_in": "2026-10-04T13:10:00+07:00",
+      "check_out": "2026-10-04T19:10:00+07:00",
+      "fee": 30000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0079",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P20",
+      "check_in": "2026-10-10T14:10:00+07:00",
+      "check_out": "2026-10-10T21:10:00+07:00",
+      "fee": 35000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0080",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P09",
+      "check_in": "2026-10-10T15:10:00+07:00",
+      "check_out": "2026-10-10T17:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0081",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P01",
+      "check_in": "2026-10-06T16:10:00+07:00",
+      "check_out": "2026-10-06T18:10:00+07:00",
+      "fee": 10000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0082",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P31",
+      "check_in": "2026-10-09T08:10:00+07:00",
+      "check_out": "2026-10-09T09:10:00+07:00",
+      "fee": 20000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0083",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P27",
+      "check_in": "2026-10-01T09:10:00+07:00",
+      "check_out": "2026-10-01T11:10:00+07:00",
+      "fee": 40000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0084",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P33",
+      "check_in": "2026-10-05T10:10:00+07:00",
+      "check_out": "2026-10-05T19:10:00+07:00",
+      "fee": 180000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0085",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P41",
+      "check_in": "2026-11-02T11:10:00+07:00",
+      "check_out": "2026-11-02T18:10:00+07:00",
+      "fee": 140000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0086",
+      "plate": "51K-471.23",
+      "vehicle_type": "O to",
+      "slot_id": "P40",
+      "check_in": "2026-10-31T12:10:00+07:00",
+      "check_out": "2026-10-31T15:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0087",
+      "plate": "51K-473.24",
+      "vehicle_type": "O to",
+      "slot_id": "P36",
+      "check_in": "2026-10-31T13:10:00+07:00",
+      "check_out": "2026-10-31T19:10:00+07:00",
+      "fee": 120000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0088",
+      "plate": "51K-474.25",
+      "vehicle_type": "O to",
+      "slot_id": "P37",
+      "check_in": "2026-10-26T14:10:00+07:00",
+      "check_out": "2026-10-26T17:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0089",
+      "plate": "51K-475.26",
+      "vehicle_type": "O to",
+      "slot_id": "P47",
+      "check_in": "2026-10-29T15:10:00+07:00",
+      "check_out": "2026-10-29T18:10:00+07:00",
+      "fee": 60000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0090",
+      "plate": "51K-476.27",
+      "vehicle_type": "O to",
+      "slot_id": "P34",
+      "check_in": "2026-10-24T16:10:00+07:00",
+      "check_out": "2026-10-24T20:10:00+07:00",
+      "fee": 80000,
+      "status": "closed"
+    },
+    {
+      "session_id": "LS-0091",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P14",
+      "check_in": "2026-10-22T08:10:00+07:00",
+      "check_out": "2026-10-22T10:10:00+07:00",
+      "fee": 10000,
+      "status": "closed",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "LS-0092",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P13",
+      "check_in": "2026-10-20T09:10:00+07:00",
+      "check_out": "2026-10-20T10:10:00+07:00",
+      "fee": 5000,
+      "status": "closed"
+    },
+    {
+      "session_id": "ACTIVE-01",
+      "plate": "59A1-123.45",
+      "vehicle_type": "Xe may",
+      "slot_id": "P01",
+      "owner": "Nguyễn Minh Anh",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T22:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active",
+      "customer_username": "khachhang"
+    },
+    {
+      "session_id": "ACTIVE-02",
+      "plate": "59A2-230.46",
+      "vehicle_type": "Xe may",
+      "slot_id": "P02",
+      "owner": "Trần Gia Huy",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T20:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-03",
+      "plate": "59A3-337.47",
+      "vehicle_type": "Xe may",
+      "slot_id": "P03",
+      "owner": "Lê Hoàng Nam",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T18:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-04",
+      "plate": "59A4-444.48",
+      "vehicle_type": "Xe may",
+      "slot_id": "P04",
+      "owner": "Phạm Thu Hà",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T16:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-05",
+      "plate": "59A5-551.49",
+      "vehicle_type": "Xe may",
+      "slot_id": "P05",
+      "owner": "Võ Quốc Bảo",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T14:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-06",
+      "plate": "59A6-658.50",
+      "vehicle_type": "Xe may",
+      "slot_id": "P06",
+      "owner": "Đặng Ngọc Linh",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T12:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-07",
+      "plate": "59A7-765.51",
+      "vehicle_type": "Xe may",
+      "slot_id": "P07",
+      "owner": "Bùi Thanh Tùng",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T10:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-08",
+      "plate": "59A8-872.52",
+      "vehicle_type": "Xe may",
+      "slot_id": "P08",
+      "owner": "Đỗ Khánh Vy",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T08:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-09",
+      "plate": "59A9-979.53",
+      "vehicle_type": "Xe may",
+      "slot_id": "P09",
+      "owner": "Ngô Đức Long",
+      "hourly_rate": 5000,
+      "check_in": "2026-11-04T06:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-10",
+      "plate": "51K-467.19",
+      "vehicle_type": "O to",
+      "slot_id": "P25",
+      "owner": "Phan Mai Chi",
+      "hourly_rate": 20000,
+      "check_in": "2026-11-04T04:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-11",
+      "plate": "51K-468.20",
+      "vehicle_type": "O to",
+      "slot_id": "P26",
+      "owner": "Dương Anh Khoa",
+      "hourly_rate": 20000,
+      "check_in": "2026-11-04T02:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-12",
+      "plate": "51K-469.21",
+      "vehicle_type": "O to",
+      "slot_id": "P27",
+      "owner": "Hoàng Bảo Trâm",
+      "hourly_rate": 20000,
+      "check_in": "2026-11-04T00:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    },
+    {
+      "session_id": "ACTIVE-13",
+      "plate": "51K-470.22",
+      "vehicle_type": "O to",
+      "slot_id": "P28",
+      "owner": "Vũ Nhật Minh",
+      "hourly_rate": 20000,
+      "check_in": "2026-11-03T22:09:40+07:00",
+      "check_out": "",
+      "fee": 0,
+      "status": "active"
+    }
+  ],
+  "rates": {
+    "USD": {
+      "rate": 3.9e-05,
+      "updated_at": "2026-11-20T21:14:01+07:00",
+      "source": "https://open.er-api.com/v6/latest/VND"
+    },
+    "EUR": {
+      "rate": 3.5e-05,
+      "updated_at": "2026-11-20T21:13:49+07:00",
+      "source": "https://open.er-api.com/v6/latest/VND"
+    }
+  },
+  "prices": {
+    "Xe may": 5000,
+    "O to": 20000
+  },
+  "feedback": [
+    {
+      "feedback_id": "FB-001",
+      "customer_name": "Nguyễn Minh Anh",
+      "plate": "",
+      "category": "Nhan vien",
+      "rating": 5,
+      "comment": "Nhân viên hướng dẫn nhanh, nhận xe không phải chờ lâu.",
+      "created_at": "2026-11-03T23:09:40+07:00",
+      "reply": "",
+      "replied_by": "",
+      "replied_at": ""
+    },
+    {
+      "feedback_id": "FB-002",
+      "customer_name": "Trần Gia Huy",
+      "plate": "",
+      "category": "Co so vat chat",
+      "rating": 4,
+      "comment": "Bãi sạch và dễ tìm chỗ. Mong sớm có thêm mái che.",
+      "created_at": "2026-11-02T23:09:40+07:00",
+      "reply": "",
+      "replied_by": "",
+      "replied_at": ""
+    },
+    {
+      "feedback_id": "FB-003",
+      "customer_name": "Phạm Thu Hà",
+      "plate": "",
+      "category": "Thanh toan",
+      "rating": 5,
+      "comment": "Chi phí rõ ràng, quy trình trả xe nhanh.",
+      "created_at": "2026-11-01T23:09:40+07:00",
+      "reply": "",
+      "replied_by": "",
+      "replied_at": ""
+    }
+  ]
+}
